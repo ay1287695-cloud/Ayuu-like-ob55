@@ -1,7 +1,7 @@
 # ⚡ Free Fire Smart Like API (OB56)
 
 <p align="center">
-  <img src="./logo.png" width="130" alt="Ayan Bro Logo">
+  <img src="./logo.png" width="130" alt="https://cdn.phototourl.com/anon/2026-12-18-012972f6-b83e-4bb5-ac09-6bffc85c28b5.png">
 </p>
 
 <h1 align="center">🔥 FREE FIRE SMART LIKE API 🔥</h1>
